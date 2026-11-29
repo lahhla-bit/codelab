@@ -1,6 +1,3 @@
-// Envia o formulário de comentários para o Formspree sem sair da página.
-// Se o JavaScript estiver desativado, o formulário continua funcionando
-// (o visitante só é levado para a página de confirmação do Formspree).
 document.querySelectorAll('.form-coment').forEach(function (form) {
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
